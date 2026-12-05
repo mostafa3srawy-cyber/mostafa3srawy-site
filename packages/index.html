@@ -1,11 +1,17 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
-<head>
+<head><script>try{if(localStorage.getItem('lang')==='en'&&!/[?&]stay/.test(location.search))location.replace('en/')}catch(e){}</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>الباقات · مصطفى عسراوي</title>
+<title>الباقات والأسعار | مصطفى عسراوي، مصمم في القاهرة</title>
 <meta name="description" content="ثلاث باقات بسعر ثابت: هوية في 48 ساعة، لاندنج بيدج تبيع، وشهر محتوى جاهز. تسليم من يومين إلى 4 أيام. الدفع 50% مقدم والباقي عند التسليم.">
 <meta name="theme-color" content="#f4f0e7">
+<link rel="canonical" href="https://mostafa3srawy.space/packages/">
+<link rel="alternate" hreflang="ar" href="https://mostafa3srawy.space/packages/"><link rel="alternate" hreflang="en" href="https://mostafa3srawy.space/packages/en/"><link rel="alternate" hreflang="x-default" href="https://mostafa3srawy.space/packages/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Mostafa Asrawy"><meta property="og:url" content="https://mostafa3srawy.space/packages/"><meta property="og:title" content="الباقات والأسعار | مصطفى عسراوي، مصمم في القاهرة"><meta property="og:description" content="ثلاث باقات بسعر ثابت: هوية في 48 ساعة، لاندنج بيدج تبيع، وشهر محتوى جاهز. تسليم من يومين إلى 4 أيام. الدفع 50% مقدم والباقي عند التسليم."><meta property="og:image" content="https://mostafa3srawy.space/social-preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="الباقات والأسعار | مصطفى عسراوي، مصمم في القاهرة"><meta name="twitter:description" content="ثلاث باقات بسعر ثابت: هوية في 48 ساعة، لاندنج بيدج تبيع، وشهر محتوى جاهز. تسليم من يومين إلى 4 أيام. الدفع 50% مقدم والباقي عند التسليم."><meta name="twitter:image" content="https://mostafa3srawy.space/social-preview.jpg">
+<link rel="icon" type="image/png" href="https://mostafa3srawy.space/mostafa-portfolio-favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -162,6 +168,8 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:14px;pa
   .contact-band{padding:58px 0}
   .top-cta{font-size:12px;padding:10px 14px}
 }
+.lang-link{font-weight:800;font-size:13px;border:1px solid var(--line);padding:9px 14px;background:#fffdf8}.lang-link:hover{border-color:var(--orange)}
+.nav{gap:14px}
 </style>
 </head>
 <body>
@@ -178,7 +186,9 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:14px;pa
       <a href="#addons">الإضافات</a>
       <a href="#retainer">الريتينر</a>
       <a href="#how">طريقة الطلب</a>
+      <a href="../index.html#behance">أعمالي</a>
     </nav>
+    <a class="lang-link" id="langLink" href="en/" hreflang="en" lang="en">English</a>
     <a class="top-cta" href="https://wa.me/201068361383" target="_blank" rel="noopener">كلمني على واتساب ↗</a>
   </div>
 </header>
@@ -301,7 +311,7 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:14px;pa
           <div class="index">03 — الدخل المتكرر</div>
           <h2>الريتينر <em>الشهري.</em></h2>
         </div>
-        <p>الباقة الشهرية هي اللي بتحوّل الشغل من طلقات لفلوس ثابتة. الأسعار دي في نص السوق المصري، مش في آخره.</p>
+        <p>الباقة الشهرية هي اللي بتحوّل الشغل من طلقات لفلوس ثابتة.</p>
       </div>
       <div class="ret-grid">
         <article class="ret">
@@ -375,8 +385,10 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:14px;pa
 <footer class="wrap">
   <span>مصطفى عسراوي © 2026</span>
   <span>جرافيك / UI / ويب / تسويق</span>
+  <a href="../index.html#behance">← أعمالي</a>
   <a href="#top">للأعلى ↑</a>
 </footer>
 
+<script>(function(){var l=document.getElementById('langLink');if(l)l.addEventListener('click',function(){try{localStorage.setItem('lang',l.getAttribute('hreflang'))}catch(e){}});})();</script>
 </body>
 </html>
