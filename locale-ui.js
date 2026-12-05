@@ -13,13 +13,12 @@
     '.manifesto-grid>div': ['تفكير / تنفيذ / تطور', 'THINKING / MAKING / MOVING'],
     '.evidence': ['ملاحظة: المشروعات التقنية معروضة وفق تقارير المعاينة، والجرافيك يضم تجارب تصميم، والفيديوهات نماذج متاحة وليست عرضًا متكاملًا للأعمال.', 'Scope note: technical projects are shown as documented demos or local previews; graphic work includes concept studies; the AI video is an available sample rather than a completed showreel.'],
     '.index': [
-      ['01 — أعمال مختارة', '02 — أرشيف التصميم الجرافيكي', '03 — خدمات إبداعية', '04 — لمحة عن الفيديو', '04 — معرض الفيديو', 'التسويق الرقمي / الأداء / منصات التواصل', '06 — أسعار واضحة ومباشرة', 'باقات إضافية للمستقلين', '07 — نبذة عني', '08 — مشروعك القادم'],
-      ['01 — SELECTED WORK', '02 — THE GRAPHIC ARCHIVE', '03 — CREATIVE CAPABILITIES', '04 — MOTION SPOTLIGHT', '04 — VIDEO SHOWCASE', 'DIGITAL MARKETING / PERFORMANCE / SOCIAL MEDIA', '06 — HONEST, SIMPLE PRICING', 'ADDITIONAL FREELANCE PACKAGES', '07 — THE PERSON BEHIND THE WORK', '08 — NEXT PROJECT']
+      ['01 — أعمال مختارة', '02 — خدمات إبداعية', '03 — لمحة عن الفيديو', '04 — معرض الفيديو', '05 — التسويق الرقمي / الأداء / منصات التواصل', '06 — أسعار واضحة ومباشرة', 'باقات إضافية للمستقلين', '07 — نبذة عني', '08 — مشروعك القادم'],
+      ['01 — SELECTED WORK', '02 — CREATIVE CAPABILITIES', '03 — MOTION SPOTLIGHT', '04 — VIDEO SHOWCASE', '05 — DIGITAL MARKETING / PERFORMANCE / SOCIAL MEDIA', '06 — HONEST, SIMPLE PRICING', 'ADDITIONAL FREELANCE PACKAGES', '07 — THE PERSON BEHIND THE WORK', '08 — NEXT PROJECT']
     ],
     '.marketing-section h2': ['نتائج التسويق الرقمي', 'DIGITAL MARKETING RESULTS'],
     '.marketing-section .section-head p': ['لقطات مختارة من نتائج منصات التواصل الاجتماعي.', 'Selected social media performance snapshots.'],
     '.mk-status>span:first-child': ['اختر أي بطاقة لعرض لقطة التقرير الأصلية.', 'Select any card to view its original report screenshot.'],
-    '.gd-count': ['79 تصميمًا مختارًا', '79 SELECTED VISUALS'],
     '.service-list h3': [['تصميم المواقع وتجربة المستخدم', 'الجرافيك والهوية البصرية', 'فيديو وحركة بالذكاء الاصطناعي', 'التسويق الرقمي'], ['Web & UI/UX', 'Graphic & Brand', 'AI Video & Motion', 'Digital Marketing']],
     '.orange-label': ['كواليس العمل', 'BEHIND THE SCENE'],
     '.motion-story h3': ['هوية.<br>استمرارية.<br>حضور.', 'Identity.<br>Continuity.<br>Presence.'],
@@ -55,26 +54,10 @@
       setText(selector, languageValues);
     });
 
-    const kicker = $('.gd-kicker');
-    if (kicker && kicker.childNodes[1]) kicker.childNodes[1].nodeValue = ar ? ' أرشيف العلامة والتصميم ' : ' BRAND & DESIGN ARCHIVE ';
-
-    const search = $('#gdSearch');
-    if (search) {
-      search.placeholder = ar ? 'ابحث في المعرض' : 'Search the gallery';
-      search.setAttribute('aria-label', ar ? 'ابحث في معرض الجرافيك' : 'Search graphic archive');
-    }
-
-    const more = $('#gdMore');
-    if (more && more.firstChild) more.firstChild.nodeValue = ar ? 'عرض تصميمات إضافية ' : 'LOAD MORE DESIGNS ';
-
     $('#primaryNav')?.setAttribute('aria-label', ar ? 'القائمة الرئيسية' : 'Main navigation');
     const menuOpen = $('#menuToggle')?.getAttribute('aria-expanded') === 'true';
     $('#menuToggle')?.setAttribute('aria-label', ar ? (menuOpen ? 'إغلاق القائمة' : 'فتح القائمة') : (menuOpen ? 'Close navigation' : 'Open navigation'));
     $('#lang')?.setAttribute('aria-label', ar ? 'تغيير اللغة' : 'Switch language');
-    $('#gdLightbox')?.setAttribute('aria-label', ar ? 'معاينة تصميم جرافيك' : 'Graphic design preview');
-    $('#gdClose')?.setAttribute('aria-label', ar ? 'إغلاق المعرض' : 'Close gallery');
-    $('#gdPrev')?.setAttribute('aria-label', ar ? 'التصميم السابق' : 'Previous design');
-    $('#gdNext')?.setAttribute('aria-label', ar ? 'التصميم التالي' : 'Next design');
     $('.marketing-highlights')?.setAttribute('aria-label', ar ? 'أمثلة مختارة من الحملات' : 'Selected historical campaign examples');
     $('.marketing-controls')?.setAttribute('aria-label', ar ? 'تصفية أدلة التسويق' : 'Marketing evidence filters');
     $('.marketing-close')?.setAttribute('aria-label', ar ? 'إغلاق' : 'Close');
@@ -92,7 +75,6 @@
     $('#nextImg')?.setAttribute('aria-label', ar ? 'الصورة التالية' : 'Next image');
     $('.contact-options a:nth-child(2)')?.replaceChildren(ar ? 'لينكدإن ↗' : 'LinkedIn ↗');
     $('.contact-options a:nth-child(5)')?.replaceChildren(ar ? 'ملف الأعمال PDF ↓' : 'PDF PORTFOLIO ↓');
-    $('#gdLightImage')?.setAttribute('alt', ar ? 'التصميم المحدد' : 'Selected graphic design artwork');
     $('#marketingFull')?.setAttribute('alt', ar ? 'لقطة شاشة أصلية لنتائج التسويق' : 'Original marketing performance screenshot');
 
     const videoLabels = ar
