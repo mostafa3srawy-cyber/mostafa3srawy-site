@@ -313,3 +313,5 @@ html[dir=rtl] .bh-badge{left:auto;right:10px}
   .bh-brand--wide .bh-projects{grid-template-columns:1fr}
 }
 .pk-link{margin:-18px 0 30px}.pk-link a{display:inline-block;padding:15px 22px;font-weight:800;font-size:12px;letter-spacing:.035em}
+.bh-badge--count{background:rgba(21,17,10,.72);letter-spacing:.1em}
+.bh-proj-sub{display:block;font-weight:600;font-size:12px;color:#8a857c;margin-top:4px;letter-spacing:0}
