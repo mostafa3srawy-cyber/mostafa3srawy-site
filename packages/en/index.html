@@ -186,6 +186,22 @@ html[dir=ltr] .ret-terms{border-right:0;border-left:3px solid var(--orange);padd
 html[dir=ltr] .contact-options a:hover{padding-right:0;padding-left:6px}
 @media(max-width:760px){html[dir=ltr] .mini-stats div+div{border-left:0;padding-left:0}}
 
+
+/* packages reel */
+.reel-block{margin-top:66px;padding-top:46px;border-top:1px solid #d7cebf;display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:46px;align-items:start}
+.reel-fig{position:relative;margin:0;background:#12130f;border:1px solid #d6ccbc;box-shadow:7px 8px 0 #ded5c7;overflow:hidden;line-height:0}
+.reel-fig video{display:block;width:100%;height:auto;background:#12130f}
+.reel-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;border:0;background:var(--orange);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 24px rgba(20,16,10,.35);transition:transform .2s ease,background .2s ease}
+.reel-play:hover{background:var(--ink);transform:translate(-50%,-50%) scale(1.06)}
+.reel-play:before{content:"";width:0;height:0;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff;margin-inline-start:5px}
+.reel-play[hidden]{display:none}
+.reel-copy .index{margin-bottom:12px}
+.reel-copy h3 em{font-style:normal;color:var(--orange);font-weight:500}
+.reel-copy h3{font:800 clamp(26px,2.6vw,38px)/1.2 'Cairo',sans-serif;margin:0 0 14px;letter-spacing:-.01em}
+.reel-copy p{color:#5f6058;font-size:15px;line-height:1.85;margin:0 0 8px;max-width:52ch}
+.reel-copy .reel-spec{font-size:12px;font-weight:800;letter-spacing:.02em;color:#8a5a45;margin:14px 0 22px}
+.reel-copy .pack-cta{display:inline-block;padding:14px 28px;margin-top:0}
+@media(max-width:860px){.reel-block{grid-template-columns:1fr;gap:28px}.reel-fig{max-width:420px;margin-inline:auto}}
 </style>
 </head>
 <body>
@@ -285,6 +301,23 @@ html[dir=ltr] .contact-options a:hover{padding-right:0;padding-left:6px}
           <div class="pack-price"><b>3,000</b><span>EGP</span><small>≈ $55</small></div>
           <a class="pack-cta" href="https://wa.me/201068361383" target="_blank" rel="noopener">Order this package ↗</a>
         </article>
+      </div>
+
+      <div class="reel-block" id="reel">
+        <figure class="reel-fig">
+          <video id="packagesReel" poster="../../assets/video/packages-reel-poster.webp" width="1080" height="1452"
+                 muted loop playsinline preload="metadata" aria-label="Video: design and marketing packages">
+            <source src="../../assets/video/packages-reel-1080x1452.mp4" type="video/mp4">
+          </video>
+          <button class="reel-play" id="reelPlay" type="button" aria-label="Play the reel"></button>
+        </figure>
+        <div class="reel-copy">
+          <div class="index">THE REEL</div>
+          <h3>The three packages, <em>in one reel.</em></h3>
+          <p>A 16-second reel covering all three packages at the prices above: a 48-hour identity, a landing page that sells, and a month of ready content.</p>
+          <div class="reel-spec">16 seconds · 1080x1452 · sound off, plays in the page</div>
+          <a class="pack-cta" href="https://wa.me/201068361383" target="_blank" rel="noopener">Order on WhatsApp ↗</a>
+        </div>
       </div>
     </div>
   </section>
@@ -406,5 +439,21 @@ html[dir=ltr] .contact-options a:hover{padding-right:0;padding-left:6px}
 </footer>
 
 <script>(function(){var l=document.getElementById('langLink');if(l)l.addEventListener('click',function(){try{localStorage.setItem('lang',l.getAttribute('hreflang'))}catch(e){}});})();</script>
+<script>
+(function(){
+  var v=document.getElementById('packagesReel'),b=document.getElementById('reelPlay');
+  if(!v||!b)return;
+  v.muted=true;
+  function start(){
+    v.muted=true;
+    if(!v.controls)v.controls=true;
+    var p=v.play();
+    if(p&&p.catch)p.catch(function(){b.hidden=false;});
+  }
+  b.addEventListener('click',function(){b.hidden=true;start();});
+  v.addEventListener('play',function(){b.hidden=true;});
+  v.addEventListener('pause',function(){if(v.currentTime>0&&!v.ended&&v.controls)return;});
+})();
+</script>
 </body>
 </html>
