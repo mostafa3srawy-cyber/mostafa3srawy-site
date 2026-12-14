@@ -21,7 +21,7 @@
     '.about .section-head h2': ['الفضول يصنع<br><em>الحرفة.</em>', 'Curiosity meets<br><em>craft.</em>'],
     '.video-frame>span': ['00:10 / نموذج فيديو تعريفي محدّث', '00:10 / UPDATED PERSONAL INTRODUCTION'],
     '.motion-meta .motion-number': [['01 / 04', '02 / 04', '03 / 04', '04 / 04'], ['01 / 04', '02 / 04', '03 / 04', '04 / 04']],
-    '.mini-stats small': [['تقارير مواقع موثقة', 'خبرة تسويق منذ'], ['DOCUMENTED WEB REPORTS', 'MARKETING EXPERIENCE SINCE']],
+    '.mini-stats small': ['خبرة تسويق منذ', 'MARKETING EXPERIENCE SINCE'],
     '.contact-inner>div>span': ['07 — مشروعك القادم', '07 — NEXT PROJECT'],
     '.footer span:nth-child(2)': ['مواقع / جرافيك / فيديو AI / تسويق', 'WEB / GRAPHIC / AI VIDEO / MARKETING'],
     '.footer a': ['العودة للأعلى ↑', 'BACK TO TOP ↑'],
